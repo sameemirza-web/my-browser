@@ -1,21 +1,35 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>My Browser</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyBrowser</title>
 <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<div class="box">
+<div class="navbar">
+<button onclick="goHome()">🏠 Home</button>
+<button onclick="goBack()">⬅ Back</button>
+<button onclick="goForward()">➡ Forward</button>
+<button onclick="refreshPage()">🔄 Refresh</button>
+</div>
 
-<h1>My Browser</h1>
+<div class="container">
 
-<input id="search" placeholder="Search here">
+<h1>MyBrowser</h1>
 
-<button onclick="search()">Go</button>
+<p>Search the web</p>
 
-<div id="result"></div>
+<form action="https://www.google.com/search" method="GET">
+<input
+type="text"
+name="q"
+placeholder="Search Google..."
+required>
+
+<button type="submit">Search</button>
+</form>
 
 </div>
 
