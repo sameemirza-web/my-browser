@@ -1,8 +1,15 @@
-function search(){
+function goHome() {
+    window.location.href = "/";
+}
 
-let text=document.getElementById("search").value;
+function goBack() {
+    history.back();
+}
 
-document.getElementById("result").innerHTML=
-"You searched: "+text;
+function goForward() {
+    history.forward();
+}
 
+function refreshPage() {
+    location.reload();
 }
